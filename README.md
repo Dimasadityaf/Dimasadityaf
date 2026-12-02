@@ -1,7 +1,19 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:34A853&height=180&section=header&text=Hai,%20saya%20Dimas%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=4285F4&center=true&vCenter=true&width=480&lines=Data+Engineering;Data+Analysis;Otomasi+%26+Web+Development" alt="Interest" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&height=40&pause=1200&color=4285F4&center=true&vCenter=true&width=480&lines=Data+Engineering;Data+Analysis;Otomasi+%26+Web+Development" alt="Interest" />
+</p>
+
+<p align="center">
+  Lulusan S1 Informatika yang fokus pada data engineering dan analisis data, dengan pengalaman membangun aplikasi web dan Android.
+</p>
+
+<h3 align="center">🚀 Proyek</h3>
+
+<p align="center">
+  <b>Aplikasi Gudang</b>: manajemen stok berbasis Google Apps Script<br>
+  <b>CRM Niaga</b>: aplikasi Android untuk data pelanggan<br>
+  <b>Meditakar</b>: website katalog produk kemasan farmasi
 </p>
 
 <h3 align="center">🛠️ Bahasa & Tools</h3>
@@ -20,4 +32,8 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34A853,100:4285F4&height=100&section=footer" width="100%" />
+<p align="center">
+  📍 Depok, Jawa Barat
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34A853,100:4285F4&height=60&section=footer" width="100%" />
