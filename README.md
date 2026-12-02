@@ -8,13 +8,6 @@
   Lulusan S1 Informatika yang fokus pada data engineering dan analisis data, dengan pengalaman membangun aplikasi web dan Android.
 </p>
 
-<h3 align="center">🚀 Proyek</h3>
-
-<p align="center">
-  <b>Aplikasi Gudang</b>: manajemen stok berbasis Google Apps Script<br>
-  <b>CRM Niaga</b>: aplikasi Android untuk data pelanggan<br>
-  <b>Meditakar</b>: website katalog produk kemasan farmasi
-</p>
 
 <h3 align="center">🛠️ Bahasa & Tools</h3>
 
@@ -35,8 +28,5 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 </p>
 
-<p align="center">
-  📍 Depok, Jawa Barat
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:34A853,100:4285F4&height=60&section=footer" width="100%" />
