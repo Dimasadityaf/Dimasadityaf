@@ -8,8 +8,13 @@
 
 <table align="center">
   <tr>
+    <td colspan="2">
+      🔴 🟡 🟢 &nbsp;<code>dimas@github: ~</code>
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
-      <h3>🚀 Projects</h3>
+      <h3><code>$ ls projects/</code></h3>
       <a href="https://github.com/Dimasadityaf/dataco-supply-chain-analysis"><b>Supply Chain Analysis</b></a><br>
       180k orders: SQL, Python, Looker Studio<br><br>
       <a href="https://github.com/Dimasadityaf/credit-risk-analysis"><b>Credit Risk Analysis</b></a><br>
@@ -18,12 +23,12 @@
       Offline-first app: Kotlin, Jetpack Compose, Room<br><br>
       <a href="https://github.com/Dimasadityaf/FMCG-Sales-Profit-Dataset-2023-2025-Analysis"><b>FMCG Profit Analysis</b></a><br>
       2023–2025 data: Excel pivot tables and dashboard
-      <h3>📜 Certifications</h3>
+      <h3><code>$ cat certs.txt</code></h3>
       <b>Data Engineering</b>: Komdigi<br>
       <b>Network Administrator (Madya)</b>: BNSP
     </td>
     <td valign="top" width="50%">
-      <h3>🛠️ Languages & Tools</h3>
+      <h3><code>$ cat stack.txt</code></h3>
       <b>Languages</b><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
@@ -53,18 +58,17 @@
   </tr>
   <tr>
     <td valign="top">
-      <h3>🎮 Hobbies</h3>
+      <h3><code>$ cat hobbies.txt</code></h3>
       <img src="https://img.shields.io/badge/Assassin's%20Creed-8B0000?style=flat-square" />
       <img src="https://img.shields.io/badge/eFootball-1D4ED8?style=flat-square" />
       <img src="https://img.shields.io/badge/GTA-16A34A?style=flat-square" />
     </td>
     <td valign="top">
-      <h3>📫 Connect</h3>
+      <h3><code>$ ./connect.sh</code></h3>
       <a href="https://www.linkedin.com/in/dimasadityaf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
       <a href="https://www.instagram.com/dimasafn_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
       <br>📍 Depok, West Java
     </td>
   </tr>
 </table>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,30:6d28d9,60:302b63,100:0f0c29&height=100&section=footer&animation=twinkling" width="100%" />
