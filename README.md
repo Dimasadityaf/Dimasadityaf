@@ -1,14 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,70:6d28d9,100:db2777&height=150&section=header&text=Hello,%20World!%20👋&fontSize=40&fontColor=e9d5ff&fontAlignY=38&animation=twinkling" width="100%" />
 
 <p align="center">
-  <code>Data Engineering • Data Analysis • Automation</code><br><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=C084FC&center=true&vCenter=true&width=480&lines=Data+Engineering;Data+Analysis;Automation+%26+Web+Development" alt="Interest" /><br>
   Informatics graduate (S.Kom.) focused on data engineering and data analysis,<br>with hands-on projects in SQL, Python, dashboards, and Android apps.
 </p>
 
 <table align="center">
   <tr>
-    <td colspan="6" align="center">
-      🔴 🟡 🟢 &nbsp;&nbsp;<code>Dimas</code>
+    <td colspan="6" align="left">
+      🔴 🟡 🟢 &nbsp;&nbsp;<code>Dimas — Portfolio</code>
     </td>
   </tr>
   <tr>
@@ -68,7 +68,7 @@
       <h3>📫 Connect</h3>
       <a href="https://www.linkedin.com/in/dimasadityaf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
       <a href="https://www.instagram.com/dimasafn_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-
+      
     
   </tr>
 </table>
