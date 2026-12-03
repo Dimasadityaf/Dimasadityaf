@@ -3,19 +3,21 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=C084FC&center=true&vCenter=true&width=480&lines=Data+Engineering;Data+Analysis;Automation+%26+Web+Development" alt="Interest" />
   <br>
-  Informatics graduate (S.Kom.) focused on data engineering and data analysis,<br>with experience building web and Android applications.
+  Informatics graduate (S.Kom.) focused on data engineering and data analysis,<br>with hands-on projects in SQL, Python, dashboards, and Android apps.
 </p>
 
 <table align="center">
   <tr>
     <td valign="top" width="50%">
       <h3>🚀 Projects</h3>
-      <b>Warehouse App</b><br>
-      Inventory management on Google Apps Script<br><br>
-      <b>CRM Niaga</b><br>
-      Android app for customer data<br><br>
-      <b>Meditakar</b><br>
-      Product catalog for pharmaceutical packaging
+      <a href="https://github.com/Dimasadityaf/dataco-supply-chain-analysis"><b>Supply Chain Analysis</b></a><br>
+      180k orders: SQL, Python, Looker Studio<br><br>
+      <a href="https://github.com/Dimasadityaf/credit-risk-analysis"><b>Credit Risk Analysis</b></a><br>
+      32k loans: SQL, Python, Apps Script dashboard<br><br>
+      <a href="https://github.com/Dimasadityaf/aplikasi_crm_android"><b>CRM Android</b></a><br>
+      Offline-first app: Kotlin, Jetpack Compose, Room<br><br>
+      <a href="https://github.com/Dimasadityaf/FMCG-Sales-Profit-Dataset-2023-2025-Analysis"><b>FMCG Profit Analysis</b></a><br>
+      2023–2025 data: Excel pivot tables and dashboard
       <h3>📜 Certifications</h3>
       <b>Data Engineering</b>: Komdigi<br>
       <b>Network Administrator (Madya)</b>: BNSP
@@ -35,6 +37,8 @@
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
       <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white" />
+      <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
       <br><br>
       <b>Tools</b><br>
       <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" />
