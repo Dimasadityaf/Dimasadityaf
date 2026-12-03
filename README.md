@@ -59,7 +59,7 @@
       <b>Network Administrator (Madya)</b>: BNSP
     </td>
     <td colspan="2" valign="top" width="33%">
-      <h3>🎮 Hobbies</h3>
+      <h3>🎮 Game Library</h3>
       <img src="https://img.shields.io/badge/Assassin's%20Creed-4C1D95?style=flat-square" />
       <img src="https://img.shields.io/badge/eFootball-1E3A8A?style=flat-square" />
       <img src="https://img.shields.io/badge/GTA-9D174D?style=flat-square" />
