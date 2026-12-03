@@ -1,15 +1,20 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,25:0ea5e9,55:7c3aed,85:dc2626,100:0a0a1a&height=170&section=header&text=Hi,%20I%27m%20Dimas%20👋&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineering%20%C2%B7%20Data%20Analysis%20%C2%B7%20Automation&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:052e16&height=100&section=header&text=dimas%40github%3A~%24&fontSize=34&fontColor=22c55e&fontAlignY=50" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=Cursed+Energy+%3D+Data+%26+Code;Domain+Expansion%3A+Data+Engineering;Technique%3A+SQL+%2B+Python+%2B+Dashboards" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=22C55E&center=true&vCenter=true&width=520&lines=%24+whoami;Dimas+%7C+Informatics+Graduate;%24+cat+interests.txt;Data+Engineering+%7C+Data+Analysis;Automation+%26+Web+Development" alt="Typing" />
   <br>
   Informatics graduate (S.Kom.) focused on data engineering and data analysis,<br>with hands-on projects in SQL, Python, dashboards, and Android apps.
 </p>
 
 <table align="center">
   <tr>
+    <td colspan="2">
+      🔴 🟡 🟢 &nbsp;<code>dimas@github: ~</code>
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
-      <h3>🟣 Domain Expansion · Projects</h3>
+      <h3><code>$ ls projects/</code></h3>
       <a href="https://github.com/Dimasadityaf/dataco-supply-chain-analysis"><b>Supply Chain Analysis</b></a><br>
       180k orders: SQL, Python, Looker Studio<br><br>
       <a href="https://github.com/Dimasadityaf/credit-risk-analysis"><b>Credit Risk Analysis</b></a><br>
@@ -18,12 +23,12 @@
       Offline-first app: Kotlin, Jetpack Compose, Room<br><br>
       <a href="https://github.com/Dimasadityaf/FMCG-Sales-Profit-Dataset-2023-2025-Analysis"><b>FMCG Profit Analysis</b></a><br>
       2023–2025 data: Excel pivot tables and dashboard
-      <h3>📜 Sorcerer Rank · Certifications</h3>
+      <h3><code>$ cat certs.txt</code></h3>
       <b>Data Engineering</b>: Komdigi<br>
       <b>Network Administrator (Madya)</b>: BNSP
     </td>
     <td valign="top" width="50%">
-      <h3>🔵 Cursed Techniques · Languages & Tools</h3>
+      <h3><code>$ cat stack.txt</code></h3>
       <b>Languages</b><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
@@ -53,13 +58,13 @@
   </tr>
   <tr>
     <td valign="top">
-      <h3>🎮 Off Duty · Hobbies</h3>
+      <h3><code>$ cat hobbies.txt</code></h3>
       <img src="https://img.shields.io/badge/Assassin's%20Creed-8B0000?style=flat-square" />
       <img src="https://img.shields.io/badge/eFootball-1D4ED8?style=flat-square" />
       <img src="https://img.shields.io/badge/GTA-16A34A?style=flat-square" />
     </td>
     <td valign="top">
-      <h3>🔴 Summon · Connect</h3>
+      <h3><code>$ ./connect.sh</code></h3>
       <a href="https://www.linkedin.com/in/dimasadityaf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
       <a href="https://www.instagram.com/dimasafn_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
       <br>📍 Depok, West Java
@@ -67,4 +72,4 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,15:dc2626,45:7c3aed,75:0ea5e9,100:0a0a1a&height=100&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:052e16,100:0d1117&height=60&section=footer&text=%24+exit&fontSize=20&fontColor=22c55e" width="100%" />
