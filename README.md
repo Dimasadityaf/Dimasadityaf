@@ -47,6 +47,8 @@
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&logo=gnubash&logoColor=white" />
       <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" />
     </td>
   </tr>
   <tr>
