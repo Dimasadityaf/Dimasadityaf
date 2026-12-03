@@ -1,16 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,70:6d28d9,100:db2777&height=150&section=header&text=Hi,%20I%27m%20Dimas%20👋&fontSize=40&fontColor=e9d5ff&fontAlignY=38&animation=twinkling" width="100%" />
 
 <p align="center">
-  <code>Data Engineering • Data Analysis • Automation</code><br><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=C084FC&center=true&vCenter=true&width=480&lines=Data+Engineering;Data+Analysis;Automation+%26+Web+Development" alt="Interest" />
+  <br>
   Informatics graduate (S.Kom.) focused on data engineering and data analysis,<br>with hands-on projects in SQL, Python, dashboards, and Android apps.
 </p>
 
 <table align="center">
-  <tr>
-    <td colspan="2" align="center">
-      🔴 🟡 🟢 &nbsp;&nbsp;<code>Dimas — Portfolio</code>
-    </td>
-  </tr>
   <tr>
     <td valign="top" width="50%">
       <h3>🚀 Projects</h3>
@@ -58,9 +54,9 @@
   <tr>
     <td valign="top">
       <h3>🎮 Hobbies</h3>
-      <img src="https://img.shields.io/badge/Assassin's%20Creed-4C1D95?style=flat-square" />
-      <img src="https://img.shields.io/badge/eFootball-1E3A8A?style=flat-square" />
-      <img src="https://img.shields.io/badge/GTA-9D174D?style=flat-square" />
+      <img src="https://img.shields.io/badge/Assassin's%20Creed-8B0000?style=flat-square" />
+      <img src="https://img.shields.io/badge/eFootball-1D4ED8?style=flat-square" />
+      <img src="https://img.shields.io/badge/GTA-16A34A?style=flat-square" />
     </td>
     <td valign="top">
       <h3>📫 Connect</h3>
@@ -70,3 +66,5 @@
     </td>
   </tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,30:6d28d9,60:302b63,100:0f0c29&height=100&section=footer&animation=twinkling" width="100%" />
