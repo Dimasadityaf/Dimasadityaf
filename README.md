@@ -8,7 +8,7 @@
 <table align="center">
   <tr>
     <td colspan="6" align="left">
-      🔴 🟡 🟢 &nbsp;&nbsp;<code>Dimas — Portfolio</code>
+      🔴 🟡 🟢 &nbsp;&nbsp;<code>Dimas</code>
     </td>
   </tr>
   <tr>
