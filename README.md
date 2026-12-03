@@ -62,7 +62,7 @@
       <h3>🎮 Game Library</h3>
       <img src="https://img.shields.io/badge/Assassin's%20Creed-4C1D95?style=flat-square" />
       <img src="https://img.shields.io/badge/eFootball-1E3A8A?style=flat-square" />
-      <img src="https://img.shields.io/badge/GTA-9D174D?style=flat-square" />
+      <img src="https://img.shields.io/badge/GTA%20V-9D174D?style=flat-square" />
       <img src="https://img.shields.io/badge/Valorant-9F1239?style=flat-square" />
       <img src="https://img.shields.io/badge/PUBG%20Mobile-0369A1?style=flat-square" />
       <img src="https://img.shields.io/badge/Clash%20of%20Clans-6D28D9?style=flat-square" />
