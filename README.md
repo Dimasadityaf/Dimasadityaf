@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:052e16&height=100&section=header&text=dimas%40github%3A~%24&fontSize=34&fontColor=22c55e&fontAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:1e3a8a,100:475569&height=150&section=header&text=Hi,%20I%27m%20Dimas%20👋&fontSize=40&fontColor=f1f5f9&fontAlignY=38&desc=dimas%40github%3A~%24&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=22C55E&center=true&vCenter=true&width=520&lines=%24+whoami;Dimas+%7C+Informatics+Graduate;%24+cat+interests.txt;Data+Engineering+%7C+Data+Analysis;Automation+%26+Web+Development" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&height=30&pause=1200&color=93C5FD&center=true&vCenter=true&width=520&lines=%24+whoami;Dimas+%7C+Informatics+Graduate;%24+cat+interests.txt;Data+Engineering+%7C+Data+Analysis;Automation+%26+Web+Development" alt="Typing" />
   <br>
   Informatics graduate (S.Kom.) focused on data engineering and data analysis,<br>with hands-on projects in SQL, Python, dashboards, and Android apps.
 </p>
@@ -59,9 +59,9 @@
   <tr>
     <td valign="top">
       <h3><code>$ cat hobbies.txt</code></h3>
-      <img src="https://img.shields.io/badge/Assassin's%20Creed-8B0000?style=flat-square" />
-      <img src="https://img.shields.io/badge/eFootball-1D4ED8?style=flat-square" />
-      <img src="https://img.shields.io/badge/GTA-16A34A?style=flat-square" />
+      <img src="https://img.shields.io/badge/Assassin's%20Creed-334155?style=flat-square" />
+      <img src="https://img.shields.io/badge/eFootball-1E3A8A?style=flat-square" />
+      <img src="https://img.shields.io/badge/GTA-475569?style=flat-square" />
     </td>
     <td valign="top">
       <h3><code>$ ./connect.sh</code></h3>
@@ -72,4 +72,4 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:052e16,100:0d1117&height=60&section=footer&text=%24+exit&fontSize=20&fontColor=22c55e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:475569,50:1e3a8a,100:0b1220&height=100&section=footer&text=%24%20exit&fontSize=20&fontColor=f1f5f9&fontAlignY=70&animation=fadeIn" width="100%" />
