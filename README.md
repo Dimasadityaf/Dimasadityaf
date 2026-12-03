@@ -54,9 +54,9 @@
   <tr>
     <td valign="top">
       <h3>🎮 Hobbies</h3>
-      <img src="https://img.shields.io/badge/Assassin's%20Creed-8B0000?style=flat-square" />
-      <img src="https://img.shields.io/badge/eFootball-1D4ED8?style=flat-square" />
-      <img src="https://img.shields.io/badge/GTA-16A34A?style=flat-square" />
+      <img src="https://img.shields.io/badge/Assassin's%20Creed-4C1D95?style=flat-square" />
+      <img src="https://img.shields.io/badge/eFootball-1E3A8A?style=flat-square" />
+      <img src="https://img.shields.io/badge/GTA-9D174D?style=flat-square" />
     </td>
     <td valign="top">
       <h3>📫 Connect</h3>
