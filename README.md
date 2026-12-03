@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,70:6d28d9,100:db2777&height=180&section=header&text=Hi,%20I%27m%20Dimas%20👋&fontSize=40&fontColor=e9d5ff&fontAlignY=38&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,70:6d28d9,100:db2777&height=150&section=header&text=Hi,%20I%27m%20Dimas%20👋&fontSize=40&fontColor=e9d5ff&fontAlignY=40&animation=twinkling" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&height=40&pause=1200&color=C084FC&center=true&vCenter=true&width=480&lines=Data+Engineering;Data+Analysis;Automation+%26+Web+Development" alt="Interest" />
@@ -18,6 +18,7 @@
 
 <h3 align="center">🛠️ Languages & Tools</h3>
 
+<p align="center"><b>Languages</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -26,15 +27,38 @@
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
+
+<p align="center"><b>Data & Database</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+</p>
+
+<p align="center"><b>Tools</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCode-211E1E?style=for-the-badge&logo=windowsterminal&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCode-211E1E?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+</p>
+
+<h3 align="center">📜 Certifications</h3>
+
+<p align="center">
+  <b>Data Engineering</b>: Komdigi<br>
+  <b>Network Administrator (Madya)</b>: BNSP
+</p>
+
+<h3 align="center">🎮 Beyond Code</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Assassin's%20Creed-8B0000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/eFootball-1D4ED8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GTA-16A34A?style=for-the-badge" />
 </p>
 
 <p align="center">
