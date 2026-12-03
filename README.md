@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Informatics graduate (B.Sc.) focused on data engineering and data analysis, with experience building web and Android applications.
+  Informatics graduate (S.Kom.) focused on data engineering and data analysis, with experience building web and Android applications.
 </p>
 
 <h3 align="center">🚀 Projects</h3>
