@@ -12,18 +12,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="3" valign="top" width="50%">
-      <h3>🚀 Projects</h3>
-      <a href="https://github.com/Dimasadityaf/dataco-supply-chain-analysis"><b>Supply Chain Analysis</b></a><br>
-      180k orders: SQL, Python, Looker Studio<br><br>
-      <a href="https://github.com/Dimasadityaf/credit-risk-analysis"><b>Credit Risk Analysis</b></a><br>
-      32k loans: SQL, Python, Apps Script dashboard<br><br>
-      <a href="https://github.com/Dimasadityaf/aplikasi_crm_android"><b>CRM Android</b></a><br>
-      Offline-first app: Kotlin, Jetpack Compose, Room<br><br>
-      <a href="https://github.com/Dimasadityaf/FMCG-Sales-Profit-Dataset-2023-2025-Analysis"><b>FMCG Profit Analysis</b></a><br>
-      2023–2025 data: Excel pivot tables and dashboard
-    </td>
-    <td colspan="3" valign="top" width="50%">
+    <td colspan="6" valign="top">
       <h3>🛠️ Languages & Tools</h3>
       <b>Languages</b><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -72,8 +61,7 @@
       <h3>📫 Connect</h3>
       <a href="https://www.linkedin.com/in/dimasadityaf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
       <a href="https://www.instagram.com/dimasafn_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-      
-    
+    </td>
   </tr>
 </table>
 
